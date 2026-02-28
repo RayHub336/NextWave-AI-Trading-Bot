@@ -1,0 +1,13 @@
+# Configuración Ultra-Optimizada - NextWave AI Replica
+# Ajuste fino basado en 10 targets más recientes (30 Ene 2026)
+
+source=hl2
+length=20
+multiplier=0.78
+offset=-3
+timeframe=5m
+
+# Resultados:
+# Matches perfectos: 3/10
+# Matches cercanos (±5min): 1/10
+# Error promedio: 24.5 min

@@ -1,0 +1,68 @@
+# COMANDOS PARA COPIAR EN TU TERMINAL SSH (YA CONECTADO)
+
+Copia y pega estos comandos exactamente como están:
+
+## 1. Copiar archivos desde el backup más reciente:
+
+```bash
+cp /root/nextwave-ai_backup_20260131_043927/*.py /root/nextwave-ai/
+cp /root/nextwave-ai_backup_20260131_043927/*.txt /root/nextwave-ai/
+cp /root/nextwave-ai_backup_20260131_043927/*.md /root/nextwave-ai/ 2>/dev/null
+cp /root/nextwave-ai_backup_20260131_043927/*.sh /root/nextwave-ai/ 2>/dev/null
+```
+
+## 2. Verificar que los archivos estén copiados:
+
+```bash
+ls -lh /root/nextwave-ai/*.py
+```
+
+Deberías ver: `monitor_live.py`, `run_production.py`, `notifier.py`, `indicators.py`, `data_loader.py`, etc.
+
+## 3. Verificar que .env tenga tus credenciales:
+
+```bash
+cat /root/nextwave-ai/.env
+```
+
+Debe mostrar:
+```
+TELEGRAM_TOKEN=8589170618:AAFsQfkuBGFXkr_dpFcXg-k3smfNL-yjRzs
+CHAT_ID=6217573462
+...
+```
+
+## 4. Verificar que data_loader.py use OKX:
+
+```bash
+grep "okx" /root/nextwave-ai/data_loader.py
+```
+
+Deberías ver: `exchange = ccxt.okx(`
+
+**Si NO ves "okx", ejecuta:**
+```bash
+sed -i 's/binance/okx/g' /root/nextwave-ai/data_loader.py
+sed -i 's/Binance/OKX/g' /root/nextwave-ai/data_loader.py
+```
+
+## 5. 🚀 ARRANCAR EL BOT EN SCREEN:
+
+```bash
+cd /root/nextwave-ai
+source venv/bin/activate
+screen -S nextwave python run_production.py
+```
+
+### Para salir sin detener:
+1. Presiona `Ctrl+A`
+2. Luego presiona `D`
+
+### Para volver a ver el bot:
+```bash
+screen -r nextwave
+```
+
+---
+
+¡Listo! El bot estará corriendo 24/7 monitoreando SOL/USDT y enviando alertas a Telegram.

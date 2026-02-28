@@ -1,0 +1,13 @@
+# Configuración Optimizada - NextWave AI Replica
+# Basado en 19 targets verificados (28-30 Ene 2026)
+
+source=hl2
+length=20
+multiplier=0.79
+offset=-3
+timeframe=5m
+
+# Resultados:
+# Matches perfectos: 5/19
+# Matches cercanos: 5/19
+# Error promedio:  18.9 min

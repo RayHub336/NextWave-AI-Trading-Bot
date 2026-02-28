@@ -1,0 +1,15 @@
+﻿================================================================================
+DIAGNËSTICO DE SEÐALES SOL/USDT - ┌LTIMOS 3 D═AS
+================================================================================
+
+Parßmetros NextWave utilizados:
+  - Source: hlc3
+  - Length: 31
+  - Multiplier: 0.89
+  - Offset: -1
+  - Timeframe: 5m
+
+Descargando datos de SOL/USDT (·ltimas 964 velas)...
+Descargando 964 velas de SOL/USDT en 5m desde OKX...
+Descarga completada. 300 registros obtenidos.
+Desde: 2026-02-02 16:25:00 Hasta: 2026-02-03 17:20:00

@@ -1,0 +1,26 @@
+[Unit]
+Description=NextWave AI Trading Bot - SOL/USDT Monitor
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_USERNAME
+WorkingDirectory=/home/YOUR_USERNAME/nextwave-ai
+Environment="PATH=/home/YOUR_USERNAME/nextwave-ai/venv/bin"
+ExecStart=/home/YOUR_USERNAME/nextwave-ai/venv/bin/python run_production.py
+
+# Auto-reinicio en caso de fallo
+Restart=always
+RestartSec=10
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=nextwave-ai
+
+# Límites de recursos (opcional)
+# LimitNOFILE=65536
+# MemoryLimit=500M
+
+[Install]
+WantedBy=multi-user.target

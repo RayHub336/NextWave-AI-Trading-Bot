@@ -1,0 +1,12 @@
+# NextWave AI - Production Dependencies
+# Core trading and data processing
+ccxt>=4.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Technical analysis
+pandas_ta>=0.3.14b
+
+# Configuration and API
+python-dotenv>=1.0.0
+requests>=2.31.0
